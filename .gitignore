@@ -1,0 +1,40 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+*.pyc
+
+# Node
+node_modules/
+.next/
+dist/
+coverage/
+.dev/
+
+# OS / editors
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# Data
+data/fallback/*
+!data/fallback/.gitkeep
+
+.claude
+
+
+planning/
+docs/design/*
+docs/plans/*
+
+skills/*
+
+AGENTS.md
